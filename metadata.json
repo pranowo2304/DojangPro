@@ -1,0 +1,6 @@
+{
+  "name": "Taekwondo Dojang Pro",
+  "description": "Sistem Manajemen Dojang Taekwondo lengkap: Registrasi, Data Siswa, Iuran SPP, Jadwal, Absensi, Materi, Catatan Latihan, Analisa SWOT Atlet, Laporan Keuangan, dan Notifikasi WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
